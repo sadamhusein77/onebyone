@@ -1,0 +1,3 @@
+note: 
+- put each part of component in /src/presentation/component/features/<name-features>
+- use shadcn for any component needed

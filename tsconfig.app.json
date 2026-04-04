@@ -27,11 +27,12 @@
     /* Path Aliases */
     "baseUrl": ".",
     "paths": {
+      "@/*": ["./src/*"],
       "@src/presentation/components/*": ["./src/presentation/components/*"],
       "@src/shared/*": ["./src/shared/*"],
       "@src/domain/*": ["./src/domain/*"],
       "@src/data/*": ["./src/data/*"],
-      "@src/assets/*": ["./src/assets/*"],
+      "@src/assets/*": ["./src/assets/*"]
     }
   },
   "include": ["src"]
