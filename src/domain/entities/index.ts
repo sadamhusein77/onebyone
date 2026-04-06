@@ -52,8 +52,6 @@ export interface ContactFormData {
   message: string;
 }
 
-export * from './kanban';
-
 export interface ContactResponse {
   success: boolean;
   message: string;
